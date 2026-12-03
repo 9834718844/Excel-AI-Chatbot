@@ -1,0 +1,21 @@
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Sensitive credentials
+.env
+.streamlit/secrets.toml
+
+# Excel files containing private data
+*.xlsx
+*.xls
+*.xlsm
+
+# Virtual environment
+venv/
+.venv/
+
+# System files
+.DS_Store
+Thumbs.db
